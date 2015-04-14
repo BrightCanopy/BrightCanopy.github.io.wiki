@@ -9,6 +9,6 @@ This is just a place to keep notes and configuration information. We can start s
 
 ## Required Firestorm Configuration
 
-* Set DisableMouseWarp to TRUE in Debug settings (Advanced menu in the top menu bar -> Debug Settings)
+* Set Advanced Menu>Debug/DisableMouseWarp == TRUE
 
 ## Required Linden Labs Viewer Configuration
