@@ -5,7 +5,7 @@ This is just a place to keep notes and configuration information. We can start s
 ## Required Windows Platform Configuration
 
 * Install and publish Adobe Quicktime
-* Configure bi-direction audio
+* Configure bi-directional audio
 
 ## Required Firestorm Configuration
 
