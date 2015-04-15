@@ -4,11 +4,16 @@ This is just a place to keep notes and configuration information. We can start s
 
 ## Required Windows Platform Configuration
 
-* Install Adobe Quicktime
+* Install and publish Adobe Quicktime
 * Configure bi-direction audio
 
 ## Required Firestorm Configuration
 
 * Set Advanced Menu>Debug/DisableMouseWarp == TRUE
+* Restart after configuring and delete username.
 
 ## Required Linden Labs Viewer Configuration
+
+ * do we need to disable mouse warp? (Note: Test)
+ * append --channel NoUpdate to the shortcut target string
+ * If you accidentally set a username, delete Secondlife in /user/Mainframe2/AppData/remote and /user/Mainframe2/AppData/local  (Note: doublecheck caps and spelling here)
