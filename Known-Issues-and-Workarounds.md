@@ -1,0 +1,14 @@
+Hello Beta Testers!
+
+We are using alpha stuff for alot of what we're doing so here are a few Known issue to keep us from wasting time retracing the same ground.
+
+  * For Pre Launch we will be targeting the Chrome browser only, other browsers can and do work but you will likely find issues we aren't prepared to work on yet.
+  * For Pre Launch we will be targeting non-mobile systems only, no phones or tablets. Mobile is very important and our very next goal, but we want to get the basics right first before we tackle touch.
+  * Voice works some of the time. Bi-directional audio is a bear. We'll solve this but probably not by Pre Launch.
+  * Streaming audio in general may break-up when moving. Same story. Sound effects seem to be great though, so enjoy those gestures!
+  * If you have a network glitch and your tab seems to freeze or you open a tab and the stream seems to freeze, try clicking the green (or yellow) network circles in the bottom left. That rechecks the network and may restore the stream.
+  * You will find that you can access files through the file chooser. That's by design. The instance is wiped when you logout.
+  * If you choose "disconnect" or quit or loose a wifi connection, the session will continue for a few seconds to give you the opportunity to reconnect. This is also by design.
+
+
+  
