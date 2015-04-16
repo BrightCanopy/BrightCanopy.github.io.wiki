@@ -9,9 +9,11 @@ This is just a place to keep notes and configuration information. We can start s
 
 ## Required Firestorm Configuration
 
-* Set Advanced Menu>Debug/DisableMouseWarp == TRUE
-* Restart after configuring and delete username.
-* Edit:C:\Program Files\Firestorm-Releasex64/gpu_table.txt
+* Add flag to the shortcut target:
+
+     --set DisableMouseWarp True 
+
+* Edit C:\Program Files\Firestorm-Releasex64/gpu_table.txt
 
 Replace
 
@@ -23,6 +25,7 @@ With
 
 ## Required Linden Labs Viewer Configuration
 
- * Set Advanced Menu>Debug/DisableMouseWarp == TRUE
- * append --channel NoUpdate to the [shortcut target string](https://community.secondlife.com/t5/Viewers/how-do-I-disable-automatic-updates/qaq-p/2866144/comment-id/8390#M8390)
- * Is there a way to delete a remembered user without deleting all of the config settings?
+ * append to the shortcut target
+
+    --channel NoUpdate --set DisableMouseWarp True
+
