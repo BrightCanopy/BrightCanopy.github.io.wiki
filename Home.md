@@ -13,9 +13,9 @@ This is just a place to keep notes and configuration information. We can start s
 
      --set DisableMouseWarp True 
 
-* Edit C:\Program Files\Firestorm-Releasex64/gpu_table.txt
+* Edit gpu_table*.txt in both the program files and user settings
 
-Replace
+Replace the settings for NVIDIA GRID
 
     .*NVIDIA .*GRID.*									0	0	0	1.5
 
@@ -23,9 +23,14 @@ With
 
     .*NVIDIA .*GRID.*									4	1	0	4.4
 
+ * Onboard the application shortcut (properties/Mainframe2 Onboard)
+
 ## Required Linden Labs Viewer Configuration
 
  * append to the shortcut target
 
     --channel NoUpdate --set DisableMouseWarp True
 
+ * Onboard the application shortcut (properties/Mainframe2 Onboard)
+
+You may also need to delete the old app icons from the sandbox, still deciding.
