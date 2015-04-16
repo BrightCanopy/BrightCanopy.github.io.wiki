@@ -25,4 +25,4 @@ With
 
  * Set Advanced Menu>Debug/DisableMouseWarp == TRUE
  * append --channel NoUpdate to the [shortcut target string](https://community.secondlife.com/t5/Viewers/how-do-I-disable-automatic-updates/qaq-p/2866144/comment-id/8390#M8390)
- * If you accidentally set a username, delete Secondlife in /user/Mainframe2/AppData/remote and /user/Mainframe2/AppData/local  (Note: doublecheck caps and spelling here)
+ * If you accidentally set a remembered username, delete Secondlife in /user/Mainframe2/AppData/remote and /user/Mainframe2/AppData/local  (Note: doublecheck caps and spelling here)
