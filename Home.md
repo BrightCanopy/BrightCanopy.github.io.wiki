@@ -11,7 +11,7 @@ This is just a place to keep notes and configuration information. We can start s
 
 * Set Advanced Menu>Debug/DisableMouseWarp == TRUE
 * Restart after configuring and delete username.
-* Edit:C:\Program Files\Firestorm-Releasex64 and replace: 
+* Edit:C:\Program Files\Firestorm-Releasex64/gpu_table.txt
 
 Replace
 
