@@ -10,6 +10,7 @@ We are moving really fast and are using alpha stuff for a lot of what we're doin
   * You will find that you can access files through the file chooser. That's by design. The instance is wiped when you logout.
   * If you choose "disconnect" or quit or lose a wifi connection, the session will continue for a few seconds to give you the opportunity to reconnect. This is also by design.
   * Be sure to turn off ad blockers and flash blockers and that sort of thing. They may interfere with the stream; there's a lot going on there.
+  * The beta server is in California, so you may see long ping times if that is far away from you. Pre Launch will be more distributed.
 
 
 We will eventually fix all the things. But we want to focus on making a very few things wonderful right now. Enjoy!
