@@ -3,7 +3,7 @@
 - &#10003; Streaming over the Chrome Browser
 - &#10003; 150+ VIPs (Test Subjects)
 - Persistent config by user (In Progress)
-- FAQ (in progress)
+- &#10003; FAQ
 - International Keyboard support
 - Appropriate Firestorm build 
 - Appropriate Linden Viewer build
