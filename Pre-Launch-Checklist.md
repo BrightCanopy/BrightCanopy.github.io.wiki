@@ -5,9 +5,7 @@
 - Persistent config by user (In Progress)
 - &#10003; FAQ
 - International Keyboard support
-- Appropriate Firestorm build 
-- Appropriate Linden Viewer build
-- Billing
+- Billing / Payment
 - Metering
 - Monitoring and Metrics
 - Business Suit Stuff (in progress)
