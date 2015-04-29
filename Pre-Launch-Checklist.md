@@ -5,7 +5,7 @@
 - Persistent config by user (In Progress)
 - &#10003; FAQ
 - International Keyboard support
-- Billing / Payment
+- Billing / Payment (including bitcoin)
 - Metering
-- Monitoring and Metrics
+- Monitoring and Metrics (Engagement metrics more important than acquisition)
 - Business Suit Stuff (in progress)
