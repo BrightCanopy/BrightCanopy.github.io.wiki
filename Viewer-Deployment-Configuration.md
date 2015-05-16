@@ -9,16 +9,6 @@
 
      --set DisableMouseWarp True 
 
-* Edit gpu_table*.txt in both the program files and user settings
-
-Replace the settings for NVIDIA GRID
-
-    .*NVIDIA .*GRID.*									0	0	0	1.5
-
-With
-
-    .*NVIDIA .*GRID.*									4	1	0	4.4
-
  * Onboard the application shortcut (properties/Mainframe2 Onboard)
 
 ## Required Linden Labs Viewer Configuration
