@@ -7,7 +7,7 @@
 
 * Add flag to the shortcut target:
 
-     --set DisableMouseWarp True 
+     --set DisableMouseWarp True --set FullScreen False 
 
  * Onboard the application shortcut (properties/Mainframe2 Onboard)
 
@@ -15,7 +15,7 @@
 
  * append to the shortcut target
 
-    --channel NoUpdate --set DisableMouseWarp True
+    --channel NoUpdate --set DisableMouseWarp True --set FullScreen False
 
  * Onboard the application shortcut (properties/Mainframe2 Onboard)
 
