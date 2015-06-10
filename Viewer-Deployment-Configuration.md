@@ -18,5 +18,3 @@
     --channel NoUpdate --set DisableMouseWarp True --set FullScreen False
 
  * Onboard the application shortcut (properties/Mainframe2 Onboard)
-
-You may also need to delete the old app icons from the sandbox, still deciding.
